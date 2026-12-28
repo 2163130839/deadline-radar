@@ -1,0 +1,18 @@
+{
+  "name": "deadline-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A calm, local-first radar for students and indie builders juggling hard deadlines.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "test:watch": "node --test --watch"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.16.1",
+    "@aws-amplify/backend-cli": "^1.5.1",
+    "aws-cdk-lib": "^2.180.0",
+    "constructs": "^10.4.2",
+    "typescript": "^5.7.3"
+  }
+}
